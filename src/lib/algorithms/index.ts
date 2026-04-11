@@ -4,6 +4,7 @@ import { selectionSort, info as selectionSortInfo } from "./selectionSort";
 import { insertionSort, info as insertionSortInfo } from "./insertionSort";
 import { mergeSort, info as mergeSortInfo } from "./mergeSort";
 import { quickSort, info as quickSortInfo } from "./quickSort";
+import { heapSort, info as heapSortInfo } from "./heapSort";
 
 
 /** Central registry of all available sorting algorithms. */
@@ -13,6 +14,7 @@ export const algorithms = {
   insertion: { generator: insertionSort, info: insertionSortInfo },
   merge:     { generator: mergeSort,     info: mergeSortInfo },
   quick:     { generator: quickSort,     info: quickSortInfo },
+  heap:      { generator: heapSort,      info: heapSortInfo },
 } satisfies Record<string, { generator: SortGenerator; info: AlgorithmInfo }>;
 
 export type AlgorithmKey = keyof typeof algorithms;
