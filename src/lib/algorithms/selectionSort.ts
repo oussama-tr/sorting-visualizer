@@ -39,5 +39,5 @@ export function* selectionSort(array: number[]): Generator<SortStep, void, unkno
     sorted.push(i);
   }
   sorted.push(n - 1);
-  yield { array: [...arr], sorted: [...sorted] };
+  yield { array: [...arr], sorted: Array.from({ length: n }, (_, i) => i) };
 }

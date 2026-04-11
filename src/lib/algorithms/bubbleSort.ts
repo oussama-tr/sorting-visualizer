@@ -35,5 +35,5 @@ export function* bubbleSort(array: number[]): Generator<SortStep, void, unknown>
   }
   // After n-1 passes, index 0 holds the only remaining element — implicitly sorted
   sorted.push(0);
-  yield { array: [...arr], sorted: [...sorted] };
+  yield { array: [...arr], sorted: Array.from({ length: n }, (_, i) => i) };
 }
