@@ -3,6 +3,7 @@ import { bubbleSort, info as bubbleSortInfo } from "./bubbleSort";
 import { selectionSort, info as selectionSortInfo } from "./selectionSort";
 import { insertionSort, info as insertionSortInfo } from "./insertionSort";
 import { mergeSort, info as mergeSortInfo } from "./mergeSort";
+import { quickSort, info as quickSortInfo } from "./quickSort";
 
 
 /** Central registry of all available sorting algorithms. */
@@ -11,6 +12,7 @@ export const algorithms = {
   selection: { generator: selectionSort, info: selectionSortInfo },
   insertion: { generator: insertionSort, info: insertionSortInfo },
   merge:     { generator: mergeSort,     info: mergeSortInfo },
+  quick:     { generator: quickSort,     info: quickSortInfo },
 } satisfies Record<string, { generator: SortGenerator; info: AlgorithmInfo }>;
 
 export type AlgorithmKey = keyof typeof algorithms;
