@@ -10,18 +10,6 @@ interface CanvasRendererProps {
   ariaLabel: string;
 }
 
-/**
- * CanvasRenderer
- *
- * Renders a single frame of a sort step as a bar chart on an HTML canvas.
- * The canvas is scaled for device pixel ratio and resizes to fit its container.
- *
- * Color encoding:
- * - Amber: elements being compared/read
- * - Red: elements being swapped/written
- * - Green: elements in final sorted position
- * - Grey: inactive elements
- */
 export default function CanvasRenderer({ step, maxValue, ariaLabel }: CanvasRendererProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
 

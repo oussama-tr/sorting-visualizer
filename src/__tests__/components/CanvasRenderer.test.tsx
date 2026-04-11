@@ -1,6 +1,6 @@
 import { describe, it, expect, vi, beforeAll, afterAll } from "vitest";
 import { render } from "@testing-library/react";
-import CanvasRenderer from "@/components/CanvasRenderer";
+import CanvasRenderer from "@/components/dashboard/CanvasRenderer";
 import { BAR_COLORS } from "@/lib/constants";
 import type { SortStep } from "@/lib/types";
 
