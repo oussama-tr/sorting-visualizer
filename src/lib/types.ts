@@ -4,6 +4,8 @@ export interface SortStep {
   swapping?: [number, number];
   sorted?: number[];
   activeRange?: [number, number];
+  reading?: number;
+  writing?: number;
 }
 
 export interface AlgorithmInfo {
